@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://gwynnoakwaterdamagepros.com/sitemap.xml

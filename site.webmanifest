@@ -1,0 +1,20 @@
+{
+ "name": "Gwynn Oak Water Damage Pros",
+ "short_name": "Gwynn Oak Pros",
+ "start_url": "/",
+ "display": "browser",
+ "background_color": "#F7F6FE",
+ "theme_color": "#4F46E5",
+ "icons": [
+  {
+   "src": "/icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "/icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  }
+ ]
+}
